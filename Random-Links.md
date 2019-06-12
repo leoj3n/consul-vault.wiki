@@ -1,1 +1,2 @@
 - https://discuss.kubernetes.io/t/multiple-namespaces-vs-multiple-clusters/826/10
+- https://kubernetes.io/docs/tasks/administer-cluster/namespaces/
