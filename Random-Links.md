@@ -1,0 +1,1 @@
+- https://discuss.kubernetes.io/t/multiple-namespaces-vs-multiple-clusters/826/10
